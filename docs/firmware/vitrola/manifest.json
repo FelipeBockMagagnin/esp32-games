@@ -1,7 +1,7 @@
 {
   "name": "Vitrola",
-  "version": "d5452d0",
-  "date": "2026-11-19",
+  "version": "d7da2c1",
+  "date": "2026-11-23",
   "new_install_prompt_erase": true,
   "new_install_improv_wait_time": 0,
   "builds": [

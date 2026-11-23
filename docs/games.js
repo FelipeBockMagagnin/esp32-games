@@ -43,10 +43,10 @@ window.GAMES = [
       2
     ],
     "image": "img/idle.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/idle/manifest.json",
-    "size": 670704
+    "size": 670688
   },
   {
     "id": "pet",
@@ -61,8 +61,8 @@ window.GAMES = [
       1
     ],
     "image": "img/pet.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/pet/manifest.json",
     "size": 383056
   },
@@ -79,10 +79,10 @@ window.GAMES = [
       1
     ],
     "image": "img/decaf.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/decaf/manifest.json",
-    "size": 493408
+    "size": 493392
   },
   {
     "id": "deepwell",
@@ -97,8 +97,8 @@ window.GAMES = [
       1
     ],
     "image": "img/deepwell.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/deepwell/manifest.json",
     "size": 370064
   },
@@ -115,8 +115,8 @@ window.GAMES = [
       2
     ],
     "image": "img/pomodoro.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/pomodoro/manifest.json",
     "size": 836512
   },
@@ -133,8 +133,8 @@ window.GAMES = [
       2
     ],
     "image": "img/tilde.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/tilde/manifest.json",
     "size": 437872
   },
@@ -151,10 +151,10 @@ window.GAMES = [
       1
     ],
     "image": "img/jackhammer.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/jackhammer/manifest.json",
-    "size": 438560
+    "size": 438528
   },
   {
     "id": "dice",
@@ -169,10 +169,10 @@ window.GAMES = [
       1
     ],
     "image": "img/dice.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/dice/manifest.json",
-    "size": 381536
+    "size": 381520
   },
   {
     "id": "grimhold",
@@ -187,10 +187,10 @@ window.GAMES = [
       1
     ],
     "image": "img/grimhold.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/grimhold/manifest.json",
-    "size": 615424
+    "size": 615440
   },
   {
     "id": "snake",
@@ -205,10 +205,10 @@ window.GAMES = [
       1
     ],
     "image": "img/snake.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/snake/manifest.json",
-    "size": 350128
+    "size": 350112
   },
   {
     "id": "mines",
@@ -223,10 +223,10 @@ window.GAMES = [
       1
     ],
     "image": "img/mines.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/mines/manifest.json",
-    "size": 358576
+    "size": 358560
   },
   {
     "id": "nanidle",
@@ -241,10 +241,10 @@ window.GAMES = [
       2
     ],
     "image": "img/nanidle.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/nanidle/manifest.json",
-    "size": 434272
+    "size": 434256
   },
   {
     "id": "empilha",
@@ -259,8 +259,8 @@ window.GAMES = [
       1
     ],
     "image": "img/empilha.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/empilha/manifest.json",
     "size": 355376
   },
@@ -277,8 +277,8 @@ window.GAMES = [
       2
     ],
     "image": "img/boba.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/boba/manifest.json",
     "size": 355920
   },
@@ -295,10 +295,10 @@ window.GAMES = [
       2
     ],
     "image": "img/anarch.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/anarch/manifest.json",
-    "size": 424512
+    "size": 424496
   },
   {
     "id": "fluid",
@@ -313,10 +313,10 @@ window.GAMES = [
       1
     ],
     "image": "img/fluid.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/fluid/manifest.json",
-    "size": 371344
+    "size": 371328
   },
   {
     "id": "gameboy",
@@ -533,8 +533,8 @@ window.GAMES = [
       }
     ],
     "image": "img/gameboy.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/gameboy/manifest.json",
     "size": 1286576
   },
@@ -889,8 +889,8 @@ window.GAMES = [
       }
     ],
     "image": "img/gameboymax.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/gameboymax/manifest.json",
     "size": 3646960
   },
@@ -1014,10 +1014,10 @@ window.GAMES = [
       }
     ],
     "image": "img/arduboy.png",
-    "version": "110a2a1",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/arduboy/manifest.json",
-    "size": 587872
+    "size": 588096
   },
   {
     "id": "crisp",
@@ -2498,8 +2498,8 @@ window.GAMES = [
       }
     ],
     "image": "img/crisp.png",
-    "version": "8f5a57a",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/crisp/manifest.json",
     "size": 954704
   },
@@ -2843,10 +2843,10 @@ window.GAMES = [
     "library_tag": "Músicas na vitrola",
     "library_note": "System Beeps é de Shiru, sob CC-BY 3.0. Os clássicos e as cantigas são melodias em domínio público, arranjadas para o buzzer neste repositório.",
     "image": "img/vitrola.png",
-    "version": "d5452d0",
-    "date": "2026-11-19",
+    "version": "d7da2c1",
+    "date": "2026-11-23",
     "manifest": "firmware/vitrola/manifest.json",
-    "size": 725568
+    "size": 725536
   }
 ];
-window.LAUNCHER = {"version": "110a2a1", "date": "2026-11-19", "size": 311600};
+window.LAUNCHER = {"version": "d7da2c1", "date": "2026-11-23", "size": 311584};
