@@ -30,7 +30,7 @@ python3 tools/convert_art.py         # art/ -> src/render/Art.{h,cpp}
 ## Hardware
 
 - **All TFT_eSPI setup lives in the repo root's `common.ini` (`[board]`)**; only the GLCD font.
-- **Landscape, like Decaf.** The board is held on its side, a quarter turn clockwise, so the D-pad is under the left thumb. `ROTATION` and the pins at the top of `src/main.cpp` are named for the way each button points held like that. `-DDISPLAY_LANDSCAPE=1` lays the menus out 320x240. The env builds with `-O2` instead of `-Os`, for the raycaster's inner loops.
+- **Landscape, like Decaf.** The board is held on its side, a quarter turn counterclockwise, so the D-pad is under the right thumb. `ROTATION` and the pins at the top of `src/main.cpp` are named for the way each button points held like that. `-DDISPLAY_LANDSCAPE=1` lays the menus out 320x240. The env builds with `-O2` instead of `-Os`, for the raycaster's inner loops.
 - **Controls in a run:** Up walks forward, Down back, Left and Right turn. A tap of Confirm (released within `TAP_MS`) swings the sword; held longer it charges a spell that leaves on release, stronger the longer it was held, a full charge bursting over everything near where it lands. Up and Down together pause. Buttons debounce at 15 ms, and a Confirm press shorter than a frame still reaches the run as one frame held.
 - **Backlight** (`TFT_BL`, 21) is PWM on LEDC channel 4 (`Backlight` in `lib/dotcore`), since `tone()` owns channel 0.
 - Hold Up + Down while powering on to erase the save; Settings also has a reset.

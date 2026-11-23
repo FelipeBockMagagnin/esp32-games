@@ -20,14 +20,14 @@
 #include "screens/TitleScreen.h"
 #include "ui/Themes.h"
 
-// Held on its side like Decaf, a quarter turn clockwise from the other games, so the D-pad sits
-// under the left thumb. Each button is named for the way it points held like that.
+// Held on its side like Decaf, a quarter turn counterclockwise from the other games, so the D-pad sits
+// under the right thumb. Each button is named for the way it points held like that.
 static const uint8_t ROTATION = (DISPLAY_ROTATION + 1) % 4;
-const int RIGHT_BUTTON_PIN = 19;
+const int RIGHT_BUTTON_PIN = 22;
 const int CONFIRM_BUTTON_PIN = 27;
-const int UP_BUTTON_PIN = 26;
-const int DOWN_BUTTON_PIN = 23;
-const int LEFT_BUTTON_PIN = 22;
+const int UP_BUTTON_PIN = 23;
+const int DOWN_BUTTON_PIN = 26;
+const int LEFT_BUTTON_PIN = 19;
 const int BUZZER_PIN = 32;
 
 // A quick tap of Confirm is a sword blow; the engine's 50 ms would swallow some

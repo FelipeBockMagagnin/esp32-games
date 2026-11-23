@@ -49,7 +49,7 @@ tools/run.sh list|settings out.png [theme] # The screens around the games
 ## Hardware
 
 - **All TFT_eSPI setup lives in the repo root's `common.ini` (`[board]`)**; `DISPLAY_LANDSCAPE` lays `lib/dotui` out at 320x240.
-- **Landscape**, as in `games/anarch`: held a quarter turn clockwise from the other games, D-pad under the left thumb. The pins at the top of `src/main.cpp` are named for the way each button points held like that.
+- **Landscape**, as in `games/anarch`: held a quarter turn counterclockwise from the other games, D-pad under the right thumb. The pins at the top of `src/main.cpp` are named for the way each button points held like that.
 - **Backlight** (`TFT_BL`, 21) is PWM on LEDC channel 4 (`Backlight` in `lib/dotcore`), since `tone()` owns channel 0. It never dims during a game.
 - Hold Up + Down while powering on to erase every save; Settings also has a reset. Hold Confirm to open the game menu (`returnToLauncher()`); Settings and the pause menu have a Game menu row when the launcher is installed.
 

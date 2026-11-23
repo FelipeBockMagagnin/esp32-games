@@ -17,11 +17,11 @@
 #include "screens/SettingsScreen.h"
 #include "ui/Themes.h"
 
-const int RIGHT_BUTTON_PIN = 19;
+const int RIGHT_BUTTON_PIN = 23;
 const int CONFIRM_BUTTON_PIN = 27;
-const int UP_BUTTON_PIN = 26;
-const int DOWN_BUTTON_PIN = 23;
-const int LEFT_BUTTON_PIN = 22;
+const int UP_BUTTON_PIN = 19;
+const int DOWN_BUTTON_PIN = 22;
+const int LEFT_BUTTON_PIN = 26;
 const int BUZZER_PIN = 32;
 
 // Read once a frame during a game: the library's 50 ms would lose a quick tap

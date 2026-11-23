@@ -18,7 +18,7 @@ enum class Volume : uint8_t
 static const Volume VOLUME_DEFAULT = Volume::MEDIUM;
 
 const char *volumeName(Volume v);
-// LEDC duty at 10 bits, the resolution ledcWriteTone() leaves the channel in
+// LEDC duty at 10 bits, the channel's resolution
 uint16_t volumeDuty(Volume v);
 
 Volume loadVolume();

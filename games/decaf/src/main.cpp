@@ -13,15 +13,15 @@
 #include "screens/SplashScreen.h"
 #include "ui/Themes.h"
 
-// The board is held on its side, turned a quarter clockwise from the other games, so the D-pad
-// sits under the left thumb. Each button is named for the way it points held like that: the
-// arrow the other games call Up now points right.
+// The board is held on its side, turned a quarter counterclockwise from the other games, so the D-pad
+// sits under the right thumb. Each button is named for the way it points held like that: the
+// arrow the other games call Up now points left.
 static const uint8_t ROTATION = (DISPLAY_ROTATION + 1) % 4;
-const int RIGHT_BUTTON_PIN = 19;
+const int RIGHT_BUTTON_PIN = 22;
 const int CONFIRM_BUTTON_PIN = 27;
-const int UP_BUTTON_PIN = 26;
-const int DOWN_BUTTON_PIN = 23;
-const int LEFT_BUTTON_PIN = 22;
+const int UP_BUTTON_PIN = 23;
+const int DOWN_BUTTON_PIN = 26;
+const int LEFT_BUTTON_PIN = 19;
 const int BUZZER_PIN = 32;
 
 // The engine's 50 ms is felt in a jump; the switches settle well inside this

@@ -26,7 +26,7 @@ tools/shot.sh out.png [key:frames]...  # The game on the PC: taps through the me
 ## Hardware
 
 - **All TFT_eSPI setup lives in the repo root's `common.ini` (`[board]`)**.
-- **Landscape**, as in `games/decaf`: held a quarter turn clockwise from the other games, D-pad under the left thumb. The pins at the top of `src/main.cpp` are named for the way each button points held like that. If the picture comes out upside down, the fix is `ROTATION`, not the pins.
+- **Landscape**, as in `games/decaf`: held a quarter turn counterclockwise from the other games, D-pad under the right thumb. The pins at the top of `src/main.cpp` are named for the way each button points held like that. Flipping `ROTATION` (1 ↔ 3) flips the hold, so Up ↔ Down and Left ↔ Right swap pins with it.
 - **Backlight** (`TFT_BL`, 21) is PWM on LEDC channel 4 (`Backlight` in `lib/dotcore`), since `tone()` owns channel 0. It never dims: a shooter has no idle moments to wait out.
 - Hold Up + Down while powering on to erase the save; hold Confirm to open the game menu (`returnToLauncher()`).
 

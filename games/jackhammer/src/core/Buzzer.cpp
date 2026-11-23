@@ -1,12 +1,13 @@
 #include "Buzzer.h"
 #include "Volume.h"
+#include <driver/ledc.h>
 
 void Buzzer::begin(int pin)
 {
     duty = volumeDuty(loadVolume());
-    ledcSetup(CHANNEL, 2000, 8);
+    ledcSetup(CHANNEL, 2000, 10);
     ledcAttachPin(pin, CHANNEL);
-    ledcWriteTone(CHANNEL, 0);
+    ledcWrite(CHANNEL, 0);
     // Core 0, away from the loop and its SPI pushes
     xTaskCreatePinnedToCore(taskEntry, "buzzer", 2048, this, 2, nullptr, 0);
 }
@@ -101,10 +102,13 @@ void Buzzer::sound(uint16_t freq)
     if (freq != sounding)
     {
         sounding = freq;
-        ledcWriteTone(CHANNEL, freq);
-        if (freq != 0)
+        if (freq == 0)
         {
-            ledcWrite(CHANNEL, duty);
+            ledcWrite(CHANNEL, 0);
+            return;
         }
+        // Not ledcWriteTone(): it plays a period at full volume before the duty lands
+        ledc_set_freq(LEDC_HIGH_SPEED_MODE, LEDC_TIMER_0, freq < 80 ? 80 : freq);
+        ledcWrite(CHANNEL, duty);
     }
 }
