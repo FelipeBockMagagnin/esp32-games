@@ -1,0 +1,9 @@
+{
+  "order": 17,
+  "name": "Licar",
+  "tagline": "Corrida 3D contra o relógio",
+  "category": "ports",
+  "description": "A corrida 3D livre de drummyfish (domínio público, CC0): dez pistas com rampas, loops, aceleradores e checkpoints, para fechar abaixo do tempo-alvo. Jogue com o aparelho deitado. Cima acelera, Baixo freia e dá ré, Esquerda e Direita viram; um toque em OK recomeça a volta e segurar OK abre o menu. Cada pista vencida e o replay da melhor volta ficam salvos, e dá para correr contra o fantasma dele.",
+  "accent": "#d04830",
+  "icon": [76, 96, 2]
+}

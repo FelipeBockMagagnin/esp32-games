@@ -16,7 +16,7 @@ for TFT_eSPI's fonts). Snake's field is drawn the same way, by its own tools/sho
 Grimhold's first-person view, turned upright like Decaf's. Boba's LCD is drawn the same way, and so is Fluid's
 ink.
 Anarch's level 1 is played by the game itself on the PC (its tools/shot.sh, which needs g++) and
-turned upright too, and so is a dungeon of Dark & Under on the Arduboy (its tools/run.sh, which
+turned upright too, and so is a race of Licar (its tools/shot.sh), and so is a dungeon of Dark & Under on the Arduboy (its tools/run.sh, which
 also needs a firmware build).
 Run from the repo root:
 python3 tools/make_mockups.py
@@ -70,6 +70,9 @@ BOBA_SCENE = "theme_Classic"
 ANARCH = GAMES / "anarch"
 # Its tools/shot.sh moves into level 1: up to the lamp by the first building
 ANARCH_MOVES = ["wait:60", "up:40", "left:12", "up:30", "a:3", "wait:10"]
+LICAR = GAMES / "licar"
+# Its tools/shot.sh races LCtiny3 (map 7) from the start, over the first jump
+LICAR_MAP, LICAR_MOVES = "7", ["up:70"]
 ARDUBOY = GAMES / "arduboy"
 # Its tools/run.sh plays Dark & Under past the title into the first hallway, two steps in
 ARDUBOY_GAME = "darkunder"
@@ -550,6 +553,14 @@ def anarch():
         return Image.open(shot).convert("RGB").rotate(90, expand=True)
 
 
+def licar():
+    with tempfile.TemporaryDirectory() as tmp:
+        shot = Path(tmp) / "frame.png"
+        subprocess.run([str(LICAR / "tools" / "shot.sh"), str(shot), LICAR_MAP, *LICAR_MOVES], check=True,
+                       stdout=subprocess.DEVNULL, env={"TMPDIR": tmp, "PATH": "/usr/bin:/bin"})
+        return Image.open(shot).convert("RGB").rotate(90, expand=True)
+
+
 def arduboy():
     with tempfile.TemporaryDirectory() as tmp:
         shot = Path(tmp) / "frame.png"
@@ -571,6 +582,6 @@ if __name__ == "__main__":
                        ("pomodoro", pomodoro), ("tilde", tilde), ("jackhammer", jackhammer),
                        ("dice", dice), ("snake", snake), ("grimhold", grimhold), ("mines", mines),
                        ("nanidle", nanidle), ("empilha", empilha), ("dobra", dobra), ("boba", boba), ("fluid", fluid), ("vitrola", vitrola),
-                       ("anarch", anarch), ("arduboy", arduboy), ("crisp", crisp)):
+                       ("anarch", anarch), ("licar", licar), ("arduboy", arduboy), ("crisp", crisp)):
         draw().save(GAMES / name / "screen.png", optimize=True)
         print(GAMES / name / "screen.png")
