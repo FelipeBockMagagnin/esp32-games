@@ -20,10 +20,6 @@ window.CATEGORIES = [
     "name": "Ports"
   },
   {
-    "id": "comunidade",
-    "name": "Jogos da comunidade"
-  },
-  {
     "id": "emuladores",
     "name": "Emuladores",
     "description": "Consoles de outros tempos com jogos livres e de código aberto já dentro: nada para baixar nem copiar. Clique em ☰ para ver os jogos de cada um."
