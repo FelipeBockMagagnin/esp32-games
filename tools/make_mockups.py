@@ -61,6 +61,9 @@ NANIDLE_SCENE = "04_adventure_xp"
 EMPILHA = GAMES / "empilha"
 # The scene of its tools/shots.sh the cartridge shows: a tall stack, a long piece and its ghost
 EMPILHA_SCENE = "09_cascade_set_up"
+DOBRA = GAMES / "dobra"
+# The scene of its tools/shots.sh the cartridge shows: every tile from 2 to 4096 in the Dusk theme
+DOBRA_SCENE = "06_showcase"
 BOBA = GAMES / "boba"
 # The scene of its tools/shots.sh the cartridge shows: the long-eared adult, calling, two poops by it
 BOBA_SCENE = "theme_Classic"
@@ -518,6 +521,13 @@ def empilha():
         return Image.open(Path(tmp) / f"{EMPILHA_SCENE}.png").convert("RGB")
 
 
+def dobra():
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run([str(DOBRA / "tools" / "shots.sh"), tmp], check=True, stdout=subprocess.DEVNULL,
+                       env={"TMPDIR": tmp, "PATH": "/usr/bin:/bin", "HOME": str(Path.home())})
+        return Image.open(Path(tmp) / f"{DOBRA_SCENE}.png").convert("RGB")
+
+
 def fluid():
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run([str(FLUID / "tools" / "shots.sh"), tmp], check=True, stdout=subprocess.DEVNULL,
@@ -560,7 +570,7 @@ if __name__ == "__main__":
     for name, draw in (("idle", idle), ("pet", pet), ("decaf", decaf), ("deepwell", deepwell),
                        ("pomodoro", pomodoro), ("tilde", tilde), ("jackhammer", jackhammer),
                        ("dice", dice), ("snake", snake), ("grimhold", grimhold), ("mines", mines),
-                       ("nanidle", nanidle), ("empilha", empilha), ("boba", boba), ("fluid", fluid), ("vitrola", vitrola),
+                       ("nanidle", nanidle), ("empilha", empilha), ("dobra", dobra), ("boba", boba), ("fluid", fluid), ("vitrola", vitrola),
                        ("anarch", anarch), ("arduboy", arduboy), ("crisp", crisp)):
         draw().save(GAMES / name / "screen.png", optimize=True)
         print(GAMES / name / "screen.png")

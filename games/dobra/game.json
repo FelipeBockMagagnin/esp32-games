@@ -1,0 +1,9 @@
+{
+  "order": 16,
+  "name": "Dobra",
+  "tagline": "Deslize os números e junte os iguais",
+  "category": "mini",
+  "description": "Todas as peças deslizam juntas para o lado que você mandar, e duas iguais que se encontram viram uma só, com o dobro do valor. A cada jogada nasce mais uma: monte números cada vez maiores antes que o tabuleiro trave. Três tamanhos (3x3, 4x4 e 5x5), cada um com sua meta, recorde de pontos e de maior peça, e a partida fica salva para continuar depois. Cinco temas, do crepúsculo ao papel e à telinha verde de bolso.",
+  "accent": "#2f90bc",
+  "icon": [5, 113, 2]
+}
