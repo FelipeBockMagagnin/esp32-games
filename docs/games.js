@@ -319,6 +319,42 @@ window.GAMES = [
     "size": 371328
   },
   {
+    "id": "dobra",
+    "name": "Dobra",
+    "tagline": "Deslize os números e junte os iguais",
+    "category": "mini",
+    "description": "Todas as peças deslizam juntas para o lado que você mandar, e duas iguais que se encontram viram uma só, com o dobro do valor. A cada jogada nasce mais uma: monte números cada vez maiores antes que o tabuleiro trave. Três tamanhos (3x3, 4x4 e 5x5), cada um com sua meta, recorde de pontos e de maior peça, e a partida fica salva para continuar depois. Cinco temas, do crepúsculo ao papel e à telinha verde de bolso.",
+    "accent": "#2f90bc",
+    "icon": [
+      5,
+      113,
+      2
+    ],
+    "image": "img/dobra.png",
+    "version": "c09dc15",
+    "date": "2026-12-01",
+    "manifest": "firmware/dobra/manifest.json",
+    "size": 360688
+  },
+  {
+    "id": "licar",
+    "name": "Licar",
+    "tagline": "Corrida 3D contra o relógio",
+    "category": "ports",
+    "description": "A corrida 3D livre de drummyfish (domínio público, CC0): dez pistas com rampas, loops, aceleradores e checkpoints, para fechar abaixo do tempo-alvo. Jogue com o aparelho deitado. Cima acelera, Baixo freia e dá ré, Esquerda e Direita viram; um toque em OK recomeça a volta e segurar OK abre o menu. Cada pista vencida e o replay da melhor volta ficam salvos, e dá para correr contra o fantasma dele.",
+    "accent": "#d04830",
+    "icon": [
+      76,
+      96,
+      2
+    ],
+    "image": "img/licar.png",
+    "version": "81b781e",
+    "date": "2026-12-01",
+    "manifest": "firmware/licar/manifest.json",
+    "size": 487280
+  },
+  {
     "id": "gameboy",
     "name": "Game Boy",
     "tagline": "25 jogos livres de Game Boy",
