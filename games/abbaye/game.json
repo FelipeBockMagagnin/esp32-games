@@ -1,0 +1,9 @@
+{
+  "order": 25,
+  "name": "L'Abbaye des Morts",
+  "tagline": "Fuga por uma abadia maldita",
+  "category": "ports",
+  "description": "O jogo de plataforma de Locomalito, com música e sons de Gryzor87 (arte CC-BY 3.0) e código GPL da versão de nevat. Em 1208, o cátaro Jean Raymond foge dos cruzados para dentro de uma abadia em ruínas e precisa juntar as doze cruzes espalhadas por 24 salas. Jogue com o aparelho deitado. Esquerda e Direita andam, Baixo agacha, OK pula; Cima pausa, e no menu dá para trocar entre o visual de 8 e de 16 bits e ligar ou desligar o som. Só os efeitos tocam no buzzer, sem música. Como no original, o progresso não fica salvo: as lápides marcam onde Jean volta depois de morrer.",
+  "accent": "#e0c838",
+  "icon": [125, 136, 1]
+}

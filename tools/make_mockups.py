@@ -73,6 +73,9 @@ ANARCH_MOVES = ["wait:60", "up:40", "left:12", "up:30", "a:3", "wait:10"]
 LICAR = GAMES / "licar"
 # Its tools/shot.sh races LCtiny3 (map 7) from the start, over the first jump
 LICAR_MAP, LICAR_MOVES = "7", ["up:70"]
+ABBAYE = GAMES / "abbaye"
+# Its tools/shot.sh skips the title and the story, then Jean runs right from the crusaders and jumps
+ABBAYE_MOVES = ["wait:30", "ok:2", "wait:30", "ok:2", "wait:40", "right:50", "ok:2", "right:14"]
 ARDUBOY = GAMES / "arduboy"
 # Its tools/run.sh plays Dark & Under past the title into the first hallway, two steps in
 ARDUBOY_GAME = "darkunder"
@@ -561,6 +564,14 @@ def licar():
         return Image.open(shot).convert("RGB").rotate(90, expand=True)
 
 
+def abbaye():
+    with tempfile.TemporaryDirectory() as tmp:
+        shot = Path(tmp) / "frame.png"
+        subprocess.run([str(ABBAYE / "tools" / "shot.sh"), str(shot), *ABBAYE_MOVES], check=True,
+                       stdout=subprocess.DEVNULL, env={"TMPDIR": tmp, "PATH": "/usr/bin:/bin"})
+        return Image.open(shot).convert("RGB").rotate(90, expand=True)
+
+
 def arduboy():
     with tempfile.TemporaryDirectory() as tmp:
         shot = Path(tmp) / "frame.png"
@@ -582,6 +593,6 @@ if __name__ == "__main__":
                        ("pomodoro", pomodoro), ("tilde", tilde), ("jackhammer", jackhammer),
                        ("dice", dice), ("snake", snake), ("grimhold", grimhold), ("mines", mines),
                        ("nanidle", nanidle), ("empilha", empilha), ("dobra", dobra), ("boba", boba), ("fluid", fluid), ("vitrola", vitrola),
-                       ("anarch", anarch), ("licar", licar), ("arduboy", arduboy), ("crisp", crisp)):
+                       ("anarch", anarch), ("licar", licar), ("abbaye", abbaye), ("arduboy", arduboy), ("crisp", crisp)):
         draw().save(GAMES / name / "screen.png", optimize=True)
         print(GAMES / name / "screen.png")
